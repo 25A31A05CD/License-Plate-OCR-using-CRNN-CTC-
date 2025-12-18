@@ -1,0 +1,24 @@
+powershell -c "irm https://astral.sh/uv/install.ps1 | iex"    
+uv venv --python=3.11 ocrenv
+ uv pip install numpy opencv-python matplotlib scikit-learn
+ uv pip install tensorflow==2.15    
+ pip install tensorflow==2.15 --no-cache-dir --disable-pip-version-check     
+ pip install tensorflow==2.20.0 --no-cache-dir
+  uv venv --python=3.10 tfenv                      
+  .\tfenv\Scripts\activate                
+   pip install tensorflow==2.11 --no-cache-dir                                                                   
+   .\tfenv\Scripts\python.exe -V                     
+    pip install tensorflow==2.11 --no-cache-dir    
+     python train.py       
+     uv pip install opencv              
+     uv pip install opencv              
+      install opencv-python              
+      .\tfenv\Scripts\python.exe -m ensurepip --default-pip    
+      Get-ChildItem .\tfenv\Scripts     
+       python predict.py                     
+       git info 
+       git mailinfo     
+       python .\inference_model.py   
+       git config --global user.email   
+       git config --global user.name
+        git config --local user.email           
